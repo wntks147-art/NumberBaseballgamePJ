@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\NumBaseball.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\NumBaseball.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\NumBaseballEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\NumBaseball">
+      <UniqueIdentifier>{235C257A-86A3-36D8-8B75-4697E22E17F0}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\NumBaseball\NumBaseball.Build.cs">
+      <Filter>Source\NumBaseball</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\NumBaseball\NumBaseball.cpp">
+      <Filter>Source\NumBaseball</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\NumBaseball\NumBaseball.h">
+      <Filter>Source\NumBaseball</Filter>
+    </ClCompile>
+    <Filter Include="Source\NumBaseball\Game">
+      <UniqueIdentifier>{DB3C3023-2889-30FE-88E6-B819A326E9E8}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\NumBaseball\Game\MyGameModeBase.cpp">
+      <Filter>Source\NumBaseball\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\NumBaseball\Game\MyGameModeBase.h">
+      <Filter>Source\NumBaseball\Game</Filter>
+    </ClCompile>
+    <Filter Include="Source\NumBaseball\Player">
+      <UniqueIdentifier>{4977DE94-476B-3122-9E5F-81C0ED82CD58}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\NumBaseball\Player\MyPlayerController.cpp">
+      <Filter>Source\NumBaseball\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\NumBaseball\Player\MyPlayerController.h">
+      <Filter>Source\NumBaseball\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\NumBaseball\Player\MyPlayerState.cpp">
+      <Filter>Source\NumBaseball\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\NumBaseball\Player\MyPlayerState.h">
+      <Filter>Source\NumBaseball\Player</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
